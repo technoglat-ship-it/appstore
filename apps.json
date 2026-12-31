@@ -15,5 +15,11 @@
     "desc": "זה לחנות הריקה",
     "source": "file",
     "file": "APSS K.apkapps"
-  }
+  },
+    {
+    "name": "הקבצים לחנות",
+    "desc": "זה לחנות הריקה",
+    "source": "file",
+    "file": "AAA"  
+    }
 ]
